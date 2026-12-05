@@ -1,6 +1,6 @@
 ---
 name: tsukiyo-design-system
-description: "v1.6.0 — Сборка макетов в Figma на дизайн-системе Tsukiyo (edtech, ночь/луна, тёмная тема, десктоп 1440 и мобилка 390): каталог компонентов, иконки, логотип, токены цвета/отступов/радиусов, моды Desktop/Mobile, текстовые стили, правила консистентности. Use when building any Tsukiyo screen in Figma for desktop or mobile — sign in, sign up, onboarding, home, catalog, course, checkout, lesson, quiz, profile, settings, modal, bottom sheet, toast, empty/error/loading state; when choosing a component, icon, color, spacing or text style; when reviewing a Tsukiyo mockup. Собери экран, сделай мобильную версию, сделай макет, добавь состояние ошибки."
+description: "v1.6.1 — Сборка макетов в Figma на дизайн-системе Tsukiyo (edtech, ночь/луна, тёмная тема, десктоп 1440 и мобилка 390): каталог компонентов, иконки, логотип, токены цвета/отступов/радиусов, моды Desktop/Mobile, текстовые стили, правила консистентности. Use when building any Tsukiyo screen in Figma for desktop or mobile — sign in, sign up, onboarding, home, catalog, course, checkout, lesson, quiz, profile, settings, modal, bottom sheet, toast, empty/error/loading state; when choosing a component, icon, color, spacing or text style; when reviewing a Tsukiyo mockup. Собери экран, сделай мобильную версию, сделай макет, добавь состояние ошибки."
 ---
 
 # Дизайн-система Tsukiyo — как собирать макеты
@@ -46,7 +46,7 @@ Tsukiyo (月夜, «лунная ночь») — учебная платформ�
 6. **Одно главное действие на экран** — `Button Type=Primary`. Второе действие — `Secondary` или `Text`. Удаление/выход — `Destructive`. Когда открыт overlay (Modal или Bottom sheet поверх `color/scrim`), считается только его Primary: Primary экрана под затемнением не мешает, но в самом overlay Primary тоже одна.
 7. **Ошибка поля — фирменная «трещина»**: `Input State=Error` или `Text area State=Error` (ломаная красная линия под полем + `Glow/Error`) + текст ошибки в helper. Не заменять обычной красной рамкой.
 8. **Загрузка — луна**: `Moon/Loader` или `Button State=Loading`. Не использовать стандартные спиннеры.
-9. **Форматы и данные**: цены в тенге — `4 990 ₸` (пробел-разделитель тысяч, знак после числа); даты — `DD.MM.YYYY`. Примеры данных только вымышленные: имя «Айгерим С.», инициалы «АС», email `student@tsukiyo.kz`; никаких настоящих имён и почт. Нашёл настоящие в копируемом экране — замени.
+9. **Форматы и данные**: цены в тенге — `4 990 ₸` (пробел-разделитель тысяч, знак после числа); даты — `DD.MM.YYYY`. Примеры данных только вымышленные: имя «Сания С.», инициалы «СС», email `student@tsukiyo.kz`; никаких настоящих имён и почт. Нашёл настоящие в копируемом экране — замени.
 10. **Фокус** всегда виден: `State=Focus` у Input/Text area/Button даёт `Glow/Focus`.
 11. Перед созданием экрана проверь, нет ли уже фрейма с таким именем `Module / Screen / State`. Есть — правь его или спроси, заменять ли; при замене перенеси на новый экран все входящие и исходящие связи прототипа, потом удали старый. Причина: дубли путают флоу и ломают прототип.
 12. **Иконки только из пака** (`references/icons.md`), outline 1.5, 24 × 24. В компонентах — через свойство Instance swap, цвет — override обводки переменной `color/*`. Не рисовать иконки векторами и не брать из других паков.

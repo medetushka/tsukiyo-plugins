@@ -2,7 +2,7 @@
 
 Скилл учит Claude собирать макеты в Figma на дизайн-системе **Tsukiyo** — учебной платформы в стиле «лунная ночь» (月夜). Десктоп 1440 и мобилка 390, тёмная тема, русский и казахский интерфейс.
 
-Автор: Karsakbayev Medet · файл Figma: «Karsakbayev Medet — Tsukiyo» · текущая версия: **1.6.0**
+Автор: Karsakbayev Medet · файл Figma: «Karsakbayev Medet — Tsukiyo» · текущая версия: **1.6.1**
 
 ![Мобильная главная, собранная по скиллу](docs/mobile-home.png)
 
