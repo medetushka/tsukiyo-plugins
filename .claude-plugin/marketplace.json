@@ -1,12 +1,14 @@
 {
   "name": "tsukiyo-plugins",
   "description": "Мои плагины для дизайна в Figma",
-  "owner": { "name": "medetushka" },
+  "owner": {
+    "name": "medetushka"
+  },
   "plugins": [
     {
       "name": "tsukiyo",
       "source": "./plugins/tsukiyo",
-      "description": "Дизайн-система Tsukiyo: правила сборки макетов в Figma, каталог компонентов, токены"
+      "description": "Tsukiyo: от идеи до макета — product-brainstorming, grilling, idea-to-flow и дизайн-система Tsukiyo для Figma (flow to design)"
     }
   ]
 }
