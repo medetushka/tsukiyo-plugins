@@ -46,7 +46,7 @@
 | Lesson item | set (4) | `42:2549` | `490c4956616db8c792c004559b2436e97273d21c` | State: Completed, Current, Default, Locked · 560 × 74 |
 | Empty state | component | `42:2590` | `4cd7c1529c821a421a3dbc2f52a866e6011f103e` | 480 × 332 |
 | Illustration/Night | component | `21:2003` | `f8e2c215e3721734ee04bb24874384c1cbb66aa9` | 720 × 900, левая половина экранов входа |
-| Moon/Phase | set (5) | `30:21779` | `1026d82f8f000efba5af2d3e8cbab21c28d62a34` | Phase: New, Crescent, Quarter, Gibbous, Full · 24 × 24 |
+| Moon/Phase | set (6) | `30:21779` | `1026d82f8f000efba5af2d3e8cbab21c28d62a34` | Phase: New, Crescent, Quarter, Gibbous, Full, Cloudy (заморозка стрика, не фаза) · 24 × 24 |
 
 ## Обратная связь
 
